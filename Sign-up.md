@@ -14,7 +14,7 @@ POST
 - `username`: string - Username for the user trying to sign up - ***UNIQUE***
 - `email`: string - Email for the user trying to sign up - ***UNIQUE***
 - `password`: string - Password for the user trying to sign up
-- `passwordValidation`: string - validation step for password
+- `passwordVerification`: string - validation step for password
 
 ### Request 
 - Request with Valid credentials
