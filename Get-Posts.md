@@ -24,20 +24,22 @@ GET
 ### Request 
 - Request
 ```bash
-curl -X -H "X-Access-Token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE1MTYxMzc5MDcsInVzZXJuYW1lIjoiYW1hc3NlbG90IiwidXNlcklkIjoxLCJpYXQiOjE1MTYxMzQzMDd9.789Uwt-IRWxtgRBxLtpnIifz4PQ54HcMqz7T188Wfi4" -X GET http://localhost:3000/posts?title=test&location=Paris 
+curl -X -H "X-Access-Token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE1MTYxMzc5MDcsInVzZXJuYW1lIjoiYW1hc3NlbG90IiwidXNlcklkIjoxLCJpYXQiOjE1MTYxMzQzMDd9.789Uwt-IRWxtgRBxLtpnIifz4PQ54HcMqz7T188Wfi4" -X GET http://212.47.231.5/posts?search=Second article
 ```
 - Response
 ```json
-{
-    "id": 9,
-    "title": "test",
-    "location": "Paris 75013",
-    "difficulty": "5",
-    "content": "this is the content",
-    "userId": 26,
-    "updatedAt": "2018-01-17T10:27:05.016Z",
-    "createdAt": "2018-01-17T10:27:05.016Z"
-}
+[
+    {
+        "id": 2,
+        "title": "Second article",
+        "content": "Le second article",
+        "location": "Paris 75018",
+        "difficulty": 2,
+        "createdAt": "2018-01-17T10:45:14.000Z",
+        "updatedAt": "2018-01-17T10:45:14.000Z",
+        "userId": 1
+    }
+]
 ```
 
 - Request with `search parameter`:
