@@ -16,8 +16,10 @@ POST
 
 ### Query Parameters
 
-- `username`: string - Username for the user trying to login
-- `password`: string - Password for the user trying to login
+- `title`: string - The title of the post
+- `content`: string - The content of the post
+- `difficulty`: integer - the difficulty level for the place to discover
+- `location`: string - the location of the place
 
 ### Request 
 - Request with Valid Informations
